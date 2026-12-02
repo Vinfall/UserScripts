@@ -1,8 +1,9 @@
 // ==UserScript==
 // @name          Skip Redirect Inplace
 // @namespace     https://github.com/Vinfall/UserScripts
-// @version       1.6.0
+// @version       1.7.1
 // @author        Vinfall
+// @match         https://2dfan.com/*
 // @match         https://acg.gamer.com.tw/*
 // @match         https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/*
 // @match         https://forum.gamer.com.tw/*
@@ -23,6 +24,9 @@
 // @match         https://www.touchgal.ink/*
 // @match         https://www.landian.news/*
 // @match         https://www.landiannews.com/*
+// @exclude-match https://2dfan.com/checkin
+// @exclude-match https://2dfan.com/login
+// @exclude-match https://2dfan.com/signup
 // @exclude-match https://www.tiangal.com/question*
 // @exclude-match https://www.tiangal.com/sign*
 // @exclude-match https://www.tiangal.com/tougao*
@@ -57,6 +61,7 @@
         ['a[href*="/redirect?url="]', /\/redirect\?url=([^&]+)/, true],
         ['a[href*="https://steamcommunity.com/linkfilter/?u="]', /https:\/\/steamcommunity.com\/linkfilter\/\?u=([^&]+)/, false],
         ['a[href*="/go?url="]', /\/go\?url=([^&]+)/, true],
+        ['a[href*="/jump?url="]', /\/jump\?url=([^&]+)/, true],
         ['a[href*="/p/cushion?to="]', /[?&]to=([^&]+)/, false],
         ['a[href*="/l/?uddg="]', /\/l\/\?uddg=([^&]+)/, true],
         // ['a[href*="link3.shortnest.com/st?"]', /https:\/\/link3\.shortnest\.com\/st\?api=[^&]+&url=([^&]+)/, true], // just disable JavaScript
