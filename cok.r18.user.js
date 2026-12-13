@@ -2,7 +2,7 @@
 // @name              COK.R18
 // @name:zh-cn        刚满 18 岁 Cookie 版
 // @namespace         https://github.com/Vinfall/UserScripts
-// @version           0.20.0
+// @version           0.21.0
 // @author            Vinfall
 // @match             https://archive.org/details/*
 // @match             https://archive.org/download/*
@@ -17,6 +17,7 @@
 // @match             https://moepedia.net/
 // @match             https://moepedia.net/*
 // @match             https://moepedia.net/game/*
+// @match             https://nhentai.net/*
 // @match             https://ntrdb.com/
 // @match             https://ntrdb.com/*
 // @match             https://store.epicgames.com/p/*
@@ -38,6 +39,9 @@
 // @match             https://www.ptt.cc/ask/over18?from=*
 // @match             https://www.ptt.cc/bbs/*/*.html
 // @exclude-match     https://fc2db.net/auth/*
+// @exclude-match     https://nhentai.net/login*
+// @exclude-match     https://nhentai.net/register*
+// @exclude-match     https://nhentai.net/reset-password*
 // @exclude-match     https://store.epicgames.com/login*
 // @exclude-match     https://www.gog.com/forum/*
 // @exclude-match     https://www.mangagamer.com/account_create.php
@@ -131,6 +135,11 @@ const config = [
     {
         domains: ['moepedia.net'],
         name: 'adult',
+        value: '1',
+    },
+    {
+        domains: ['nhentai.net'],
+        name: 'age_verified',
         value: '1',
     },
     {
