@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name          Skip Redirect Inplace
 // @namespace     https://github.com/Vinfall/UserScripts
-// @version       1.7.1
+// @version       1.7.2
 // @author        Vinfall
 // @match         https://2dfan.com/*
 // @match         https://acg.gamer.com.tw/*
@@ -21,7 +21,7 @@
 // @match         https://www.cnblogs.com/*
 // @match         https://www.gcores.com/*
 // @match         https://www.tiangal.com/*
-// @match         https://www.touchgal.ink/*
+// @match         https://www.touchgal.pro/*
 // @match         https://www.landian.news/*
 // @match         https://www.landiannews.com/*
 // @exclude-match https://2dfan.com/checkin
@@ -31,10 +31,10 @@
 // @exclude-match https://www.tiangal.com/sign*
 // @exclude-match https://www.tiangal.com/tougao*
 // @exclude-match https://www.tiangal.com/wp-login.php*
-// @exclude-match https://www.touchgal.ink/auth*
-// @exclude-match https://www.touchgal.ink/doc*
-// @exclude-match https://www.touchgal.ink/login
-// @exclude-match https://www.touchgal.ink/register
+// @exclude-match https://www.touchgal.pro/auth*
+// @exclude-match https://www.touchgal.pro/doc*
+// @exclude-match https://www.touchgal.pro/login
+// @exclude-match https://www.touchgal.pro/register
 // @run-at        document-end
 // @grant         none
 // @icon          data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⏭️</text></svg>
